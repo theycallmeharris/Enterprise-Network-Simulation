@@ -1,4 +1,4 @@
-![Network Topology Diagram](topology-diagram.png)
+![Network Topology Diagram](image.png)
 
 # Enterprise Network Infrastructure Simulation 🌐
 
