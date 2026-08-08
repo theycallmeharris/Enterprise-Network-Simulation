@@ -1,3 +1,5 @@
+![Network Topology Diagram](topology-diagram.png)
+
 # Enterprise Network Infrastructure Simulation 🌐
 
 A comprehensive enterprise-grade network topology designed, configured, and simulated from scratch using **Cisco Packet Tracer**. This project demonstrates core networking principles including hierarchical network design, Inter-VLAN routing, dynamic routing protocols, and enterprise perimeter security.
